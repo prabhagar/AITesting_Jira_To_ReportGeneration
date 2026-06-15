@@ -1,0 +1,15 @@
+# Node dependencies
+node_modules/
+
+# Environment secrets
+.env
+
+# Generated test artifacts
+playwright-report/
+test-results/
+.features-gen/
+features/generated/
+
+# OS/editor files
+.DS_Store
+.vscode/
